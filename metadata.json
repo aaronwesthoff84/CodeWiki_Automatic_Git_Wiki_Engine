@@ -1,0 +1,6 @@
+{
+  "name": "CodeWiki - Repo Automatic Wiki Engine",
+  "description": "Dynamic wiki generation, architecture synthesis, automated summaries, and interactive dependency visualization for public GitHub repositories.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
